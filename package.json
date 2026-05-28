@@ -1,0 +1,18 @@
+{
+  "name": "pi-hashline",
+  "version": "1.0.0",
+  "description": "Structured patching for pi — edit files by line number instead of retyping old text. No more 'string not found' errors.",
+  "keywords": ["pi-package", "pi", "coding-agent", "edit-tool", "hashline", "structured-patch"],
+  "license": "MIT",
+  "author": "huantuoshen-prog",
+  "repository": "github.com/huantuoshen-prog/pi-hashline",
+  "pi": {
+    "extensions": ["./index.ts"],
+    "image": "https://raw.githubusercontent.com/huantuoshen-prog/pi-hashline/main/assets/demo.png"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "files": ["index.ts", "README.md"]
+}
